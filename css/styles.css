@@ -183,7 +183,7 @@ body {
   padding: 20px;
 }
 .feature-icon {
-  width: 270px; 
+  width: 100%; 
   height: 120px; 
   margin: 0 auto 30px; 
   background-color: #f5f4fa; 
@@ -294,11 +294,9 @@ overflow: hidden;
 .team-list {
   display: flex;
   gap: 30px;
-
 }
 
 .team-item {
-  flex: 1 1 20%;
   border-radius: 4px;
   text-align: center;
   background:#FFFFFF ;
@@ -356,9 +354,9 @@ overflow: hidden;
   padding: 60px 0;
 }
 
-.footer .container {
+.footer-container {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: flex-start;
 }
 
@@ -565,3 +563,133 @@ overflow: hidden;
   background: var(--accent);
   color: #fff;
 }
+
+/* СПРАЙТИ */
+
+.social-list {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 16px 0 30px;
+  padding: 0;
+  list-style: none;
+}
+
+.social-list a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 250ms ease;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+  color: #afb1b8;
+  transition: color 250ms ease;
+}
+
+.social-list a:hover {
+  background-color: #2196f3;
+}
+
+.social-list a:hover .social-icon {
+  color: #fff;
+}
+
+/* КЛІЄНТИ */
+
+.customers {
+  padding-top: 94px;
+  padding-bottom: 94px;
+  background-color: #ffffff;
+}
+
+.customers-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #212121;
+}
+
+.customers-list {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+.customers-item {
+  list-style: none;
+}
+
+.customers-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 106px;
+  height: 60px;
+  border: 1px solid #afb1b8;
+  border-radius: 4px;
+  transition: border-color 250ms, color 250ms;
+  color: #afb1b8;
+}
+
+.customers-link:hover,
+.customers-link:focus {
+  border-color: #2196f3;
+  color: #2196f3;
+}
+
+.customers-icon {
+  width: 106px;
+  height: 60px;
+}
+
+/* FOOTER ICONS */
+
+.footer-socials {
+  margin-top: 20px;
+}
+
+.footer-socials-title {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-socials-list {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.footer-social-link {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 250ms ease;
+}
+
+.footer-social-icon {
+  width: 20px;
+  height: 20px;
+  color: #ffffff;
+  transition: color 250ms ease;
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+  background-color: #2196f3;
+}
+
